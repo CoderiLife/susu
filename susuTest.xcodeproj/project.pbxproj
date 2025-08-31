@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AA282359B19B100887F1A4B6 /* Pods_susuTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9AD530D9CA6D17F902CDAB9E /* Pods_susuTest.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		3693511D773637A7904FD9A0 /* Pods-susuTest.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-susuTest.release.xcconfig"; path = "Target Support Files/Pods-susuTest/Pods-susuTest.release.xcconfig"; sourceTree = "<group>"; };
 		3CE9017F2E64275D00E37943 /* susuTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = susuTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9AD530D9CA6D17F902CDAB9E /* Pods_susuTest.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_susuTest.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CAAC95AE2C88FDC2709D8353 /* Pods-susuTest.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-susuTest.debug.xcconfig"; path = "Target Support Files/Pods-susuTest/Pods-susuTest.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -36,6 +43,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA282359B19B100887F1A4B6 /* Pods_susuTest.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -47,6 +55,8 @@
 			children = (
 				3CE901812E64275D00E37943 /* susuTest */,
 				3CE901802E64275D00E37943 /* Products */,
+				65B7E93662ACFFDFEE8C838F /* Pods */,
+				A5EABDDB45021592AD1B3F5D /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +68,24 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		65B7E93662ACFFDFEE8C838F /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				CAAC95AE2C88FDC2709D8353 /* Pods-susuTest.debug.xcconfig */,
+				3693511D773637A7904FD9A0 /* Pods-susuTest.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A5EABDDB45021592AD1B3F5D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9AD530D9CA6D17F902CDAB9E /* Pods_susuTest.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +93,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 3CE901922E64275F00E37943 /* Build configuration list for PBXNativeTarget "susuTest" */;
 			buildPhases = (
+				3D985C7B53B9C26BCD8415EA /* [CP] Check Pods Manifest.lock */,
 				3CE9017B2E64275D00E37943 /* Sources */,
 				3CE9017C2E64275D00E37943 /* Frameworks */,
 				3CE9017D2E64275D00E37943 /* Resources */,
@@ -77,8 +106,6 @@
 				3CE901812E64275D00E37943 /* susuTest */,
 			);
 			name = susuTest;
-			packageProductDependencies = (
-			);
 			productName = susuTest;
 			productReference = 3CE9017F2E64275D00E37943 /* susuTest.app */;
 			productType = "com.apple.product-type.application";
@@ -127,6 +154,31 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		3D985C7B53B9C26BCD8415EA /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-susuTest-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		3CE9017B2E64275D00E37943 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -140,6 +192,7 @@
 /* Begin XCBuildConfiguration section */
 		3CE901932E64275F00E37943 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = CAAC95AE2C88FDC2709D8353 /* Pods-susuTest.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -167,6 +220,7 @@
 		};
 		3CE901942E64275F00E37943 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3693511D773637A7904FD9A0 /* Pods-susuTest.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
